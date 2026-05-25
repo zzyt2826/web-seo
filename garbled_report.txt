@@ -1,0 +1,5 @@
+=== class-content-meta.php ===
+L120:             // 闄嶅洖鑽夌
+L122:             // 瀛樺偍閿欒淇℃伅鍒?transient
+L520:         // 涓€娆℃€ч鐑墍鏈?term 鐨?meta 缂撳瓨锛岄伩鍏?N*4 娆℃煡璇?
+

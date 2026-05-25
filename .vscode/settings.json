@@ -1,0 +1,20 @@
+{
+  "task.allowAutomaticTasks": "prompt",
+  "markdown.validate.enabled": false,
+  "markdown.occurrencesHighlight.enabled": false,
+  "markdown.editor.pasteUrlAsFormattedLink.enabled": "never",
+  "editor.quickSuggestions": {
+    "comments": false,
+    "strings": false,
+    "other": false
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    },
+    "editor.suggest.showWords": false
+  }
+}
